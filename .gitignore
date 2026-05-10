@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environments
+venv/
+.venv/
+
+# Outputs
+outputs/
+
+# Mac
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
